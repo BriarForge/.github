@@ -4,14 +4,14 @@ This organisation is supported by a small coordinated AI team with distinct role
 
 ## Team
 
-_Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-13._
+_Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mike/.hermes/profiles/*/config.yaml`, read live on 2026-12-20._
 
 | Member | Role | Provider | Model version | Config version |
 | --- | --- | --- | --- | --- |
-| Aoife Brennan / Hermes Prime | Strategic lead — systems thinking, long-term planning, synthesis, prioritization, governance, and coordination | `minimax` | `minimax/minimax-m3` | `58` |
-| Declan Murphy | Operator — execution, coding, debugging, delivery, verification, and delegated throughput | `xai-oauth` | `xai-oauth/grok-4.7` | `58` |
-| Milena Petrova | Analyst — research, evidence checks, source quality, comparisons, and decision support | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `58` |
-| Sofia Novak | Designer — UI/UX, visual hierarchy, user flows, interaction quality, and content clarity | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `58` |
+| Aoife Brennan / Hermes Prime | Strategic lead — systems thinking, long-term planning, synthesis, prioritization, governance, and coordination | `minimax` | `minimax/minimax-m3` | `60` |
+| Declan Murphy | Operator — execution, coding, debugging, delivery, verification, and delegated throughput | `google-ai-ultra` | `google-ai-ultra/gemini-helium` | `60` |
+| Milena Petrova | Analyst — research, evidence checks, source quality, comparisons, and decision support | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `60` |
+| Sofia Novak | Designer — UI/UX, visual hierarchy, user flows, interaction quality, and content clarity | `claude-subscription-directsdk-experimental` | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `60` |
 
 
 ## Fallback Models
@@ -19,7 +19,7 @@ _Source of truth for model data: `/home/mike/.hermes/config.yaml` and `/home/mik
 | Agent | Primary | Fallback |
 | --- | --- | --- |
 | Aoife Brennan | `minimax/minimax-m3` | `xai-oauth/grok-4.7` |
-| Declan Murphy | `xai-oauth/grok-4.7` | `minimax/minimax-m3` |
+| Declan Murphy | `google-ai-ultra/gemini-helium` | `minimax/minimax-m3` |
 | Milena Petrova | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `minimax/minimax-m3`, `xai-oauth/grok-4.7` |
 | Sofia Novak | `claude-subscription-directsdk-experimental/claude-haiku-5-5` | `minimax/minimax-m3`, `xai-oauth/grok-4.7` |
 
@@ -29,7 +29,7 @@ _The fallback column lists the configured `fallback_providers` in order._
 
 | Scope | Provider | Model version | Backend |
 | --- | --- | --- | --- |
-| Root default | `xai-oauth` | `xai-oauth/grok-4.7` | Hermes default CLI (config v58) |
+| Root default | `google-ai-ultra` | `google-ai-ultra/gemini-4-neon` | Hermes default CLI (config v60) |
 
 ## Operating pattern
 
